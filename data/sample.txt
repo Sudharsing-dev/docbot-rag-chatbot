@@ -1,0 +1,26 @@
+Aerele Technologies is a software company based in Tiruppur, Tamil Nadu, India.
+They specialize in the Frappe framework and ERPNext development.
+Aerele contributes actively to open source repositories on GitHub.
+They work with Frappe partners across India, the Middle East, Europe, and Africa.
+Aerele is also building AI-driven products like lens.aerele.in.
+The team consists of around 40 engineers focused on production-grade business software.
+
+ERPNext is an open source ERP system built on the Frappe framework.
+It helps businesses manage accounting, inventory, HR, and more.
+ERPNext is used by thousands of companies worldwide across different industries.
+It is fully customizable and can be extended with custom apps.
+
+Frappe is a full stack web framework built on Python and JavaScript.
+It uses MariaDB as its primary database.
+Frappe provides a built-in ORM, REST API, and admin interface out of the box.
+DocTypes in Frappe are like database models that define structure of data.
+
+The internship at Aerele starts immediately for final year students.
+Interns work on real production software and open source contributions.
+The stipend starts at Rs 8000 per month and increases every 4 months.
+After graduation, interns can be converted to full time roles with CTC up to 7 lakhs.
+
+Python is the primary programming language used at Aerele.
+Git is used for version control and all contributions are visible on GitHub.
+MariaDB is the database used by the Frappe framework.
+Linux command line knowledge is preferred for developers at Aerele.

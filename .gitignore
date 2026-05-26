@@ -1,0 +1,19 @@
+# Environment
+.env
+
+# Vector store (too large for GitHub)
+vectorstore/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environment
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
